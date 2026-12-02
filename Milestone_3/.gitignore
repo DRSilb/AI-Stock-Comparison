@@ -1,0 +1,15 @@
+# Build output
+target/
+
+# IDE / OS files
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+.DS_Store
+__MACOSX/
+
+# OpenAI key file (never commit a key)
+ai.properties
